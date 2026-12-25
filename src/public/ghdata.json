@@ -3,8 +3,8 @@
 	"releaseUrl": "https://github.com/MicYou-Dev/MicYou/releases/tag/v2.2.3",
 	"releaseDate": "2026-11-21T08:27:05Z",
 	"releaseNotes": "## What's Changed\n* feat(macos): improve main window and menu bar behavior by @P3TERX in https://github.com/MicYou-Dev/MicYou/pull/396\n* fix: 核心功能修复：Steam Streaming Microphone 统一双声道 32-bit 48 kHz，修复安装后音频爆炸 by @OrientCOMPASS in https://github.com/MicYou-Dev/MicYou/pull/399\n\n## New Contributors\n* @P3TERX made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/396\n\n**Full Changelog**: https://github.com/MicYou-Dev/MicYou/compare/v2.2.2...v2.2.3",
-	"iosVersion": "1.2.1",
-	"iosReleaseUrl": "https://github.com/MicYou-Dev/MicYou-iOS/releases/tag/v1.2.1",
+	"iosVersion": "1.2.2",
+	"iosReleaseUrl": "https://github.com/MicYou-Dev/MicYou-iOS/releases/tag/v1.2.2",
 	"contributors": [
 		{
 			"login": "WhatDamon",
@@ -181,5 +181,5 @@
 			"contributions": 1
 		}
 	],
-	"fetchedAt": "2026-12-22T13:06:58.510Z"
+	"fetchedAt": "2026-12-25T22:16:07.933Z"
 }
