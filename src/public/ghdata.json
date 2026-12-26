@@ -1,8 +1,8 @@
 {
-	"version": "2.2.3",
-	"releaseUrl": "https://github.com/MicYou-Dev/MicYou/releases/tag/v2.2.3",
-	"releaseDate": "2026-11-21T08:27:05Z",
-	"releaseNotes": "## What's Changed\n* feat(macos): improve main window and menu bar behavior by @P3TERX in https://github.com/MicYou-Dev/MicYou/pull/396\n* fix: 核心功能修复：Steam Streaming Microphone 统一双声道 32-bit 48 kHz，修复安装后音频爆炸 by @OrientCOMPASS in https://github.com/MicYou-Dev/MicYou/pull/399\n\n## New Contributors\n* @P3TERX made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/396\n\n**Full Changelog**: https://github.com/MicYou-Dev/MicYou/compare/v2.2.2...v2.2.3",
+	"version": "2.3.0",
+	"releaseUrl": "https://github.com/MicYou-Dev/MicYou/releases/tag/v2.3.0",
+	"releaseDate": "2026-12-26T10:59:11Z",
+	"releaseNotes": "## What's Changed\n* fix(macos): improve desktop window experience by @P3TERX in https://github.com/MicYou-Dev/MicYou/pull/400\n* Enable ad-hoc signing for macOS bundles by @P3TERX in https://github.com/MicYou-Dev/MicYou/pull/402\n* feat(android): add floating mute button with edge auto-tuck by @3481882553 in https://github.com/MicYou-Dev/MicYou/pull/407\n* fix(web): 手机网页客户端跟随浏览器语言 / Follow browser language in phone client by @Cobesz in https://github.com/MicYou-Dev/MicYou/pull/413\n* Stop server on app exit by @chen1plus in https://github.com/MicYou-Dev/MicYou/pull/416\n* docs: add ECL-2.0 notice for Steam audio drivers by @1mtss in https://github.com/MicYou-Dev/MicYou/pull/417\n* refactor: 使用 RevoUI 重构 MicYou 安卓端界面 by @LanRhyme in https://github.com/MicYou-Dev/MicYou/pull/421\n* fix: sync saved Android audio source to AudioEngine on startup by @dfsjklw in https://github.com/MicYou-Dev/MicYou/pull/420\n* fix: treat mode.lock as stale when its PID belongs to another program by @RamiNoodle733 in https://github.com/MicYou-Dev/MicYou/pull/418\n* Switch and restore BlackHole input based on client connections by @chen1plus in https://github.com/MicYou-Dev/MicYou/pull/415\n* feat(android): add optional hardware AEC to suppress phone speaker loopback by @dfsjklw in https://github.com/MicYou-Dev/MicYou/pull/422\n\n## New Contributors\n* @3481882553 made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/407\n* @Cobesz made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/413\n* @1mtss made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/417\n* @dfsjklw made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/420\n* @RamiNoodle733 made their first contribution in https://github.com/MicYou-Dev/MicYou/pull/418\n\n**Full Changelog**: https://github.com/MicYou-Dev/MicYou/compare/v2.2.3...v2.3.0",
 	"iosVersion": "1.2.2",
 	"iosReleaseUrl": "https://github.com/MicYou-Dev/MicYou-iOS/releases/tag/v1.2.2",
 	"contributors": [
@@ -37,15 +37,21 @@
 			"contributions": 6
 		},
 		{
+			"login": "chen1plus",
+			"avatar_url": "https://avatars.githubusercontent.com/u/122733139?u=adc32d78187b6eaacfa7cc65618faf451b1d82f3&v=4",
+			"html_url": "https://github.com/chen1plus",
+			"contributions": 5
+		},
+		{
 			"login": "snowdropQwQ",
 			"avatar_url": "https://avatars.githubusercontent.com/u/85062843?u=5675d9f8d16f73a2529e33288f13d176855ebf75&v=4",
 			"html_url": "https://github.com/snowdropQwQ",
 			"contributions": 5
 		},
 		{
-			"login": "chen1plus",
-			"avatar_url": "https://avatars.githubusercontent.com/u/122733139?u=adc32d78187b6eaacfa7cc65618faf451b1d82f3&v=4",
-			"html_url": "https://github.com/chen1plus",
+			"login": "dfsjklw",
+			"avatar_url": "https://avatars.githubusercontent.com/u/64509585?v=4",
+			"html_url": "https://github.com/dfsjklw",
 			"contributions": 4
 		},
 		{
@@ -89,6 +95,12 @@
 			"avatar_url": "https://avatars.githubusercontent.com/u/108911712?u=bfa41d98dcd5c77545891cec75d9c1a5c257f6f1&v=4",
 			"html_url": "https://github.com/Hakuin123",
 			"contributions": 2
+		},
+		{
+			"login": "RamiNoodle733",
+			"avatar_url": "https://avatars.githubusercontent.com/u/117773986?u=19b9d0ce365fdb9b767f3f45d33a6e5880d092cf&v=4",
+			"html_url": "https://github.com/RamiNoodle733",
+			"contributions": 1
 		},
 		{
 			"login": "1mtss",
@@ -181,5 +193,5 @@
 			"contributions": 1
 		}
 	],
-	"fetchedAt": "2026-12-25T22:16:07.933Z"
+	"fetchedAt": "2026-12-26T12:02:52.378Z"
 }
