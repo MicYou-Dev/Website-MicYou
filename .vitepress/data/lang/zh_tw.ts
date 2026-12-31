@@ -113,6 +113,7 @@ export const footer = {
 	downloadLatest: "下載最新版本",
 	feedback: "問題回饋",
 	contributing: "貢獻指南",
+	privacyPolicy: "隱私權政策",
 	telegramChannel: "Telegram 頻道",
 	qqGroup: "QQ 群組",
 	starProject: "Star 專案",
@@ -243,6 +244,15 @@ export function getFooterData(): FooterData {
 						name: footer.contributing,
 						link: "https://github.com/MicYou-Dev/MicYou/blob/master/CONTRIBUTING.md",
 						rel: "noopener noreferrer",
+					},
+					{
+						icon: {
+							light: "mdi:shield-lock-outline",
+							dark: "mdi:shield-lock-outline",
+							color: { light: "#334355", dark: "#6b8aad" },
+						},
+						name: footer.privacyPolicy,
+						link: "/zh-TW/docs/privacy",
 					},
 				],
 			},

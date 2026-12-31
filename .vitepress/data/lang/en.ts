@@ -118,6 +118,7 @@ export const footer = {
 	downloadLatest: "Download Latest",
 	feedback: "Report Issue",
 	contributing: "Contributing Guide",
+	privacyPolicy: "Privacy Policy",
 	telegramChannel: "Telegram Channel",
 	qqGroup: "QQ Group",
 	starProject: "Star Project",
@@ -248,6 +249,15 @@ export function getFooterData(): FooterData {
 						name: footer.contributing,
 						link: "https://github.com/MicYou-Dev/MicYou/blob/master/CONTRIBUTING.md",
 						rel: "noopener noreferrer",
+					},
+					{
+						icon: {
+							light: "mdi:shield-lock-outline",
+							dark: "mdi:shield-lock-outline",
+							color: { light: "#334355", dark: "#6b8aad" },
+						},
+						name: footer.privacyPolicy,
+						link: "/en/docs/privacy",
 					},
 				],
 			},

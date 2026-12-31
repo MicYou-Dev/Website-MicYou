@@ -24,31 +24,20 @@ Description: MicYou 支持通过 Wi-Fi、USB 与 Web 网页连接，将手机麦
 
 ---
 
-# changelog
+# 更新日志 - MicYou
 
 URL: https://micyou.top/changelog
-
----
-title: 更新日志 - MicYou
-description: 查看 MicYou 各版本的功能更新、体验改进与问题修复记录。
-keywords: MicYou更新日志,MicYou版本更新,MicYou新功能,MicYou更新记录
-aside: false
----
+Description: 查看 MicYou 各版本的功能更新、体验改进与问题修复记录。
 
 <ChangelogViewer />
 
 
 ---
 
-# android-compat
+# Android 旧设备兼容构建 - MicYou
 
 URL: https://micyou.top/docs/android-compat
-
----
-title: Android 旧设备兼容构建 - MicYou
-description: 为 Android 5.0+ (API 21+) 及老旧 32 位设备编译兼容版 MicYou 客户端，让闲置手机变身电脑麦克风。
-keywords: MicYou Android,Android兼容构建,API 21,Android 5.0,老旧设备,MultiDex,Gradle构建
----
+Description: 为 Android 5.0+ (API 21+) 及老旧 32 位设备编译兼容版 MicYou 客户端，让闲置手机变身电脑麦克风。
 
 # Android 旧设备兼容构建
 
@@ -346,15 +335,10 @@ MicYou 提供了原生 iOS 客户端（[MicYou-iOS](https://github.com/MicYou-De
 
 ---
 
-# how-to-install-in-ios
+# 在 iOS 上安装 - MicYou
 
 URL: https://micyou.top/docs/how-to-install-in-ios
-
----
-title: 在 iOS 上安装 - MicYou
-description: 在 iOS 设备上自签安装 MicYou 的教程，支持使用 Sideloadly 或 LiveContainer + SideStore 进行侧载安装。
-keywords: MicYou iOS,iOS自签,iOS侧载,Sideloadly,SideStore,LiveContainer,IPA安装,iPhone麦克风
----
+Description: 在 iOS 设备上自签安装 MicYou 的教程，支持使用 Sideloadly 或 LiveContainer + SideStore 进行侧载安装。
 
 # 在 iOS 上安装
 
@@ -414,15 +398,10 @@ keywords: MicYou iOS,iOS自签,iOS侧载,Sideloadly,SideStore,LiveContainer,IPA�
 
 ---
 
-# plugin-api-reference
+# 插件 API 参考 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-api-reference
-
----
-title: 插件 API 参考 - MicYou
-description: MicYou 插件系统完整 API 手册：C ABI 结构体、WASM 导入导出、权限清单、消息协议与错误码。
-keywords: MicYou,插件API,Host API,WASM,Native,C ABI,权限
----
+Description: MicYou 插件系统完整 API 手册：C ABI 结构体、WASM 导入导出、权限清单、消息协议与错误码。
 
 # 插件 API 参考
 
@@ -583,15 +562,10 @@ message PluginMessage {
 
 ---
 
-# plugin-best-practices
+# 插件最佳实践与扩展架构 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-best-practices
-
----
-title: 插件最佳实践与扩展架构 - MicYou
-description: MicYou 插件架构设计理念、移动端扩展路线、版本兼容策略、安全模型与性能预算。
-keywords: MicYou,插件,最佳实践,安全模型,版本兼容,Android,架构设计
----
+Description: MicYou 插件架构设计理念、移动端扩展路线、版本兼容策略、安全模型与性能预算。
 
 # 插件最佳实践与扩展架构
 
@@ -660,15 +634,10 @@ keywords: MicYou,插件,最佳实践,安全模型,版本兼容,Android,架构设
 
 ---
 
-# plugin-development-guide
+# 插件开发指南 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-development-guide
-
----
-title: 插件开发指南 - MicYou
-description: 完整的 MicYou 插件开发教程：快速起步、Manifest 规范、Native 与 WASM 插件编写、Host API 及跨端通信。
-keywords: MicYou,插件开发,WASM,Native,manifest,示例插件,Host API
----
+Description: 完整的 MicYou 插件开发教程：快速起步、Manifest 规范、Native 与 WASM 插件编写、Host API 及跨端通信。
 
 # 插件开发指南
 
@@ -906,15 +875,10 @@ await callHost('play', { id: 'beep' });
 
 ---
 
-# plugin-marketplace-policy
+# 插件市场规范与准入政策 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-marketplace-policy
-
----
-title: 插件市场规范与准入政策 - MicYou
-description: 发布到 MicYou 官方插件市场的准入标准、GPLv3 插件例外条款、安全性要求与提交审核流程。
-keywords: MicYou,插件市场,准入政策,GPL例外,安全规范,提交流程
----
+Description: 发布到 MicYou 官方插件市场的准入标准、GPLv3 插件例外条款、安全性要求与提交审核流程。
 
 # 插件市场规范与准入政策
 
@@ -962,15 +926,10 @@ MicYou 项目主代码采用 GNU GPLv3 许可证，并附加官方插件例外�
 
 ---
 
-# plugin-overview
+# 插件系统总览 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-overview
-
----
-title: 插件系统总览 - MicYou
-description: MicYou 插件系统架构设计：Native 与 WASM 双运行时、DSP 音频处理链路接入、跨端消息总线与插件分类。
-keywords: MicYou,插件系统,WASM,Native,架构,DSP,跨端同步
----
+Description: MicYou 插件系统架构设计：Native 与 WASM 双运行时、DSP 音频处理链路接入、跨端消息总线与插件分类。
 
 # 插件系统总览
 
@@ -1071,15 +1030,10 @@ sequenceDiagram
 
 ---
 
-# plugin-package-format
+# 插件包格式规范 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-package-format
-
----
-title: 插件包格式规范 - MicYou
-description: MicYou 插件目录结构、plugin.json 清单定义、ZIP 打包分发与市场索引规范。
-keywords: MicYou,插件包,ZIP打包,插件市场,自动更新,包格式
----
+Description: MicYou 插件目录结构、plugin.json 清单定义、ZIP 打包分发与市场索引规范。
 
 # 插件包格式规范
 
@@ -1164,15 +1118,10 @@ MicYou 官方插件市场通过公开 Git 仓库维护索引与分发：
 
 ---
 
-# plugin-user-guide
+# 插件使用指南 - MicYou
 
 URL: https://micyou.top/docs/plugin/plugin-user-guide
-
----
-title: 插件使用指南 - MicYou
-description: MicYou 插件安装、管理、配置修改、音效板与手机跨端同步使用说明。
-keywords: MicYou,插件,用户指南,安装插件,音效板,插件市场,跨端同步
----
+Description: MicYou 插件安装、管理、配置修改、音效板与手机跨端同步使用说明。
 
 # 插件使用指南
 
@@ -1248,6 +1197,68 @@ keywords: MicYou,插件,用户指南,安装插件,音效板,插件市场,跨端�
 
 ### 启用 DSP 插件后声音卡顿或爆音？
 - 实时音频处理对性能有严格要求。如果在主音频处理函数中执行了耗时 I/O 或大内存分配，会导致音频帧掉落。请先禁用该插件，并在插件日志中排查性能瓶颈。
+
+
+---
+
+# 隐私政策 - MicYou
+
+URL: https://micyou.top/docs/privacy
+Description: MicYou（含 iOS、Android 与桌面端）的隐私政策说明。MicYou 不收集、存储或追踪任何个人数据，麦克风音频仅通过局域网或 USB 直接发送到你自己的电脑。
+
+# 隐私政策
+
+最后更新日期：2026 年 12 月 31 日
+
+本隐私政策适用于开源项目 MicYou 提供的客户端与桌面端软件（包括 **MicYou for iOS**、**MicYou for Android** 及 **MicYou 桌面端**）。MicYou 的核心设计原则是本地直连与隐私优先：**我们不收集、不存储、不出售也不共享你的任何个人数据**。
+
+## 1. 我们收集哪些数据
+
+**不收集任何数据。**
+
+- MicYou 无需注册或登录账号即可使用。
+- MicYou 不收集任何个人身份信息、使用行为统计、遥测数据、崩溃上报或广告标识符。
+- 应用内不集成任何第三方广告 SDK、统计分析 SDK 或跨应用追踪代码（在 iOS 隐私清单 `PrivacyInfo.xcprivacy` 中明确声明 `NSPrivacyTracking = false` 及空的数据收集列表）。
+
+## 2. 权限与本地数据处理说明
+
+为实现将移动设备作为电脑麦克风的核心功能，MicYou 会申请以下系统权限，所有数据仅在本地处理：
+
+- **麦克风权限**：仅在你主动发起连接并传输期间采集音频，音频流通过局域网（Wi-Fi）或 USB 数据线点对点直接发送到你自己选择的电脑端 MicYou 接收程序。音频不会上传到开发者或任何第三方服务器，应用也不会录制或保存你的音频文件。
+- **本地网络与 Bonjour 权限（iOS）**：仅用于通过 Bonjour 服务（`_micyou._tcp`）自动发现并连接同一局域网内的 MicYou 桌面端。
+- **后台音频与实时活动（iOS）**：仅用于在你锁屏或切换应用时保持麦克风音频持续传输，并在锁屏实时活动与灵动岛上展示连接状态及静音/断开控制。
+- **本机偏好存储**：你的音频格式、增益设置与常用电脑地址仅保存在设备本地（例如 iOS 的 `UserDefaults`），不会离开你的设备。
+
+## 3. 用户主动触发的操作与外部链接
+
+- **诊断信息与日志导出**：当你在“关于”页面主动点击“复制诊断信息”、“导出日志”或“报告问题”时，应用仅生成由你亲自预览并决定是否分享的技术摘要（应用版本、系统版本、设备型号及音频/传输设置）。诊断摘要会自动排除 IP 地址及个人设备名称。
+- **更新检查与外部链接**：
+  - 点击帮助文档、开源仓库或社区入口会在浏览器中打开对应外部网站。
+  - 通过 App Store 或 TestFlight 安装的 MicYou for iOS 由 Apple 分发更新，应用内不发起 GitHub 更新检查，也不在启动时向外部服务器发送请求。
+  - 通过 GitHub Releases 自行侧载或安装的桌面端/移动端版本，在开启自动检查更新时会向 GitHub 查询最新公开版本信息，该请求不附带任何个人身份信息。
+
+## 4. 文档网站说明（micyou.top）
+
+本隐私政策所在页面属于 MicYou 的静态文档网站（`micyou.top`），独立于 MicYou 客户端和桌面端软件运行。网站使用注重隐私、无 Cookie 的 Umami 统计匿名页面访问量，并拉取 GitHub 公开的发行版与贡献者信息。MicYou 应用本身不包含任何网站统计代码。
+
+## 5. 开源透明性
+
+MicYou 全部源代码公开托管于 GitHub，任何人都可以审计其网络行为与权限使用方式：
+
+- 桌面端与 Android 端：[github.com/MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou)
+- iOS 端：[github.com/MicYou-Dev/MicYou-iOS](https://github.com/MicYou-Dev/MicYou-iOS)
+
+## 6. 儿童隐私
+
+由于 MicYou 不向任何用户收集个人数据，我们不会在知情或不知情的情况下收集儿童的个人信息。
+
+## 7. 隐私政策的更新与联系方式
+
+如本隐私政策有所调整，更新后的内容将直接发布在本页面并更新顶部日期。如果你对隐私保护有任何疑问，可通过以下方式联系开发者：
+
+- iOS 端问题反馈：[github.com/MicYou-Dev/MicYou-iOS/issues](https://github.com/MicYou-Dev/MicYou-iOS/issues)
+- 桌面端与通用问题反馈：[github.com/MicYou-Dev/MicYou/issues](https://github.com/MicYou-Dev/MicYou/issues)
+- 社区讨论：[github.com/MicYou-Dev/MicYou/discussions](https://github.com/MicYou-Dev/MicYou/discussions)
 
 
 ---
@@ -1379,32 +1390,20 @@ iOS 通过 USB 连接时音频固定使用 TCP 传输。
 
 ---
 
-# download
+# 下载 MicYou - Windows、macOS、Linux、Android、iOS
 
 URL: https://micyou.top/download
-
----
-layout: page
-title: 下载 MicYou - Windows、macOS、Linux、Android、iOS
-description: 获取 MicYou 最新版本客户端，支持 Windows、macOS、Linux、Android 与 iOS，快速将手机麦克风串流至电脑。
-keywords: MicYou下载,MicYou安装,Android麦克风下载,iOS麦克风下载,iPhone麦克风,手机麦克风下载,Windows麦克风,Linux麦克风,macOS麦克风
----
+Description: 获取 MicYou 最新版本客户端，支持 Windows、macOS、Linux、Android 与 iOS，快速将手机麦克风串流至电脑。
 
 <DownloadSection />
 
 
 ---
 
-# video
+# 视频教程 - MicYou
 
 URL: https://micyou.top/video
-
----
-aside: false
-title: 视频教程 - MicYou
-description: 通过视频快速了解 MicYou 的功能特性、版本更新与实际配置使用流程。
-keywords: MicYou教程,MicYou视频,MicYou使用教程,手机麦克风教程,Android麦克风教程
----
+Description: 通过视频快速了解 MicYou 的功能特性、版本更新与实际配置使用流程。
 
 # 视频教程
 
@@ -1486,31 +1485,20 @@ Description: Stream your phone microphone to your computer over Wi-Fi, USB, or W
 
 ---
 
-# changelog
+# Changelog - MicYou
 
 URL: https://micyou.top/en/changelog
-
----
-title: Changelog - MicYou
-description: See release notes, new features, performance improvements, and bug fixes across all MicYou versions.
-keywords: MicYou changelog,MicYou updates,MicYou new features,MicYou version history
-aside: false
----
+Description: See release notes, new features, performance improvements, and bug fixes across all MicYou versions.
 
 <ChangelogViewer />
 
 
 ---
 
-# android-compat
+# Android Legacy Device Compatibility Build - MicYou
 
 URL: https://micyou.top/en/docs/android-compat
-
----
-title: Android Legacy Device Compatibility Build - MicYou
-description: Compile a custom compatibility build of the MicYou Android client for Android 5.0+ (API 21+) and 32-bit legacy devices to repurpose old phones as PC microphones.
-keywords: MicYou Android,Android compatibility build,API 21,Android 5.0,legacy devices,MultiDex,Gradle build
----
+Description: Compile a custom compatibility build of the MicYou Android client for Android 5.0+ (API 21+) and 32-bit legacy devices to repurpose old phones as PC microphones.
 
 # Android Legacy Device Compatibility Build
 
@@ -1811,15 +1799,10 @@ MicYou offers a native iOS client ([MicYou-iOS](https://github.com/MicYou-Dev/Mi
 
 ---
 
-# how-to-install-in-ios
+# Install on iOS - MicYou
 
 URL: https://micyou.top/en/docs/how-to-install-in-ios
-
----
-title: Install on iOS - MicYou
-description: Guide to sideloading and installing MicYou on iOS devices using Sideloadly or LiveContainer + SideStore.
-keywords: MicYou iOS,iOS sideload,Sideloadly,SideStore,LiveContainer,install IPA,iPhone microphone
----
+Description: Guide to sideloading and installing MicYou on iOS devices using Sideloadly or LiveContainer + SideStore.
 
 # Install on iOS
 
@@ -1879,15 +1862,10 @@ Go to iOS `Settings` -> `Privacy & Security` -> `Developer Mode` -> turn it **On
 
 ---
 
-# plugin-api-reference
+# Plugin API Reference - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-api-reference
-
----
-title: Plugin API Reference - MicYou
-description: "Complete Host API specification for MicYou plugins: C ABI structures, WASM imports/exports, permission capabilities, wire protocol, and error codes."
-keywords: MicYou,plugin API,Host API,WASM,Native,C ABI,capabilities
----
+Description: Complete Host API specification for MicYou plugins: C ABI structures, WASM imports/exports, permission capabilities, wire protocol, and error codes.
 
 # Plugin API Reference
 
@@ -2048,15 +2026,10 @@ message PluginMessage {
 
 ---
 
-# plugin-best-practices
+# Plugin Best Practices & Architecture - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-best-practices
-
----
-title: Plugin Best Practices & Architecture - MicYou
-description: Architecture design principles, mobile extension roadmap, API versioning strategy, security model, and performance budgets for MicYou plugins.
-keywords: MicYou,plugins,best practices,security model,version compatibility,Android,architecture
----
+Description: Architecture design principles, mobile extension roadmap, API versioning strategy, security model, and performance budgets for MicYou plugins.
 
 # Plugin Best Practices & Architecture
 
@@ -2125,15 +2098,10 @@ To guarantee long-term stability without breaking existing plugins, the architec
 
 ---
 
-# plugin-development-guide
+# Plugin Development Guide - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-development-guide
-
----
-title: Plugin Development Guide - MicYou
-description: "Complete developer tutorial for MicYou plugins: CLI tools, Manifest format, writing Native and WASM plugins, Host APIs, and cross-device communication."
-keywords: MicYou,plugin development,WASM,Native,manifest,plugin examples,Host API
----
+Description: Complete developer tutorial for MicYou plugins: CLI tools, Manifest format, writing Native and WASM plugins, Host APIs, and cross-device communication.
 
 # Plugin Development Guide
 
@@ -2370,15 +2338,10 @@ await callHost('play', { id: 'beep' });
 
 ---
 
-# plugin-marketplace-policy
+# Plugin Marketplace Policy - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-marketplace-policy
-
----
-title: Plugin Marketplace Policy - MicYou
-description: "Developer policies for the MicYou Plugin Marketplace: licensing terms, GPLv3 plugin exception, security requirements, and submission workflow."
-keywords: MicYou,plugin marketplace,marketplace policy,GPL exception,security requirements,submission workflow
----
+Description: Developer policies for the MicYou Plugin Marketplace: licensing terms, GPLv3 plugin exception, security requirements, and submission workflow.
 
 # Plugin Marketplace Policy
 
@@ -2426,15 +2389,10 @@ Marketplace listings adapt dynamically to user UI language settings:
 
 ---
 
-# plugin-overview
+# Plugin System Overview - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-overview
-
----
-title: Plugin System Overview - MicYou
-description: Architecture, dual runtimes, DSP pipeline integration, and cross-platform synchronization model for MicYou plugins.
-keywords: MicYou,plugin system,WASM,Native,architecture,DSP,cross-platform sync
----
+Description: Architecture, dual runtimes, DSP pipeline integration, and cross-platform synchronization model for MicYou plugins.
 
 # Plugin System Overview
 
@@ -2535,15 +2493,10 @@ sequenceDiagram
 
 ---
 
-# plugin-package-format
+# Plugin Package Format - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-package-format
-
----
-title: Plugin Package Format - MicYou
-description: Specifications for MicYou plugin directory structure, manifest schema, ZIP packaging, and marketplace repository layout.
-keywords: MicYou,plugin package,ZIP package,marketplace,auto update,package format
----
+Description: Specifications for MicYou plugin directory structure, manifest schema, ZIP packaging, and marketplace repository layout.
 
 # Plugin Package Format
 
@@ -2628,15 +2581,10 @@ The official MicYou Plugin Marketplace repository maintains metadata and package
 
 ---
 
-# plugin-user-guide
+# Plugin User Guide - MicYou
 
 URL: https://micyou.top/en/docs/plugin/plugin-user-guide
-
----
-title: Plugin User Guide - MicYou
-description: How to install, configure, and manage MicYou plugins, use soundboard hotkeys, and sync data across devices.
-keywords: MicYou,plugins,user guide,install plugins,soundpad,marketplace,cross-device sync
----
+Description: How to install, configure, and manage MicYou plugins, use soundboard hotkeys, and sync data across devices.
 
 # Plugin User Guide
 
@@ -2712,6 +2660,68 @@ When your phone connects to MicYou Desktop, the plugin message bus automatically
 
 ### Audio crackles or stutters after enabling a DSP plugin?
 - Real-time audio processing has strict timing budgets. If a DSP plugin performs blocking file I/O or heavy memory allocations on the audio thread, audio frames will be dropped. Disable the plugin and check its logs for performance bottlenecks.
+
+
+---
+
+# Privacy Policy - MicYou
+
+URL: https://micyou.top/en/docs/privacy
+Description: Privacy Policy for MicYou (iOS, Android, and Desktop). MicYou does not collect, store, or track personal data; microphone audio is streamed directly to your own computer over LAN or USB.
+
+# Privacy Policy
+
+Last updated: December 31, 2026
+
+This Privacy Policy applies to the open-source MicYou applications, including **MicYou for iOS**, **MicYou for Android**, and **MicYou Desktop** (Windows, macOS, and Linux). MicYou is built around direct local connections and privacy by design: **we do not collect, store, sell, or share any of your personal data**.
+
+## 1. Data We Collect
+
+**None.**
+
+- MicYou requires no account registration or sign-in.
+- MicYou does not collect personal information, usage analytics, telemetry, crash analytics, or advertising identifiers.
+- No third-party advertising, analytics, or cross-app tracking SDKs are included in the apps (on iOS, `PrivacyInfo.xcprivacy` declares `NSPrivacyTracking = false` and no collected data types).
+
+## 2. Permissions and Local Data Processing
+
+To turn your mobile device into a microphone for your computer, MicYou requests only the permissions required for its core functionality. All processing stays local:
+
+- **Microphone Access**: Audio is captured only while you actively start streaming and is transmitted point-to-point directly to your chosen MicYou desktop receiver over your local network (Wi-Fi) or USB cable. Audio is never sent to the developer or any third-party server, and MicYou does not record or save audio files.
+- **Local Network & Bonjour Access (iOS)**: Used exclusively to discover (`_micyou._tcp`) and connect to the MicYou desktop receiver on the same local network.
+- **Background Audio & Live Activities (iOS)**: Used solely to keep microphone streaming active while the screen is locked or the app is in the background, and to display live connection status with mute and disconnect controls on the Lock Screen and Dynamic Island.
+- **On-Device Storage**: App preferences (such as audio format, input gain, and recently used computer addresses) are stored locally on your device (for example, iOS `UserDefaults`) and never leave your device.
+
+## 3. User-Initiated Actions and External Links
+
+- **Diagnostics and Log Export**: When you explicitly choose to copy diagnostics, export session logs, or open a bug report from the About page, only the technical summary you review and choose to share is generated (app version, OS version, device model, and audio/transport settings). IP addresses and personal device names are excluded from diagnostic reports.
+- **Update Checks and External Links**:
+  - Tapping help pages, source repositories, or community links opens external websites in your browser.
+  - Builds of MicYou for iOS distributed through the App Store or TestFlight receive updates through Apple and do not perform in-app GitHub update checks or unsolicited outbound internet requests on launch.
+  - Sideloaded or GitHub-distributed builds may query GitHub Releases when automatic update checks are enabled; no personal data is sent in those requests.
+
+## 4. Documentation Website (`micyou.top`)
+
+This page is hosted on the MicYou documentation website (`micyou.top`), which operates separately from the MicYou apps. The website uses privacy-focused, cookieless Umami analytics for anonymous page-view statistics and fetches public GitHub release and contributor metadata. None of this website telemetry is present inside the MicYou applications.
+
+## 5. Open-Source Transparency
+
+All source code for MicYou is publicly available on GitHub for independent inspection:
+
+- Desktop & Android: [github.com/MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou)
+- iOS: [github.com/MicYou-Dev/MicYou-iOS](https://github.com/MicYou-Dev/MicYou-iOS)
+
+## 6. Children's Privacy
+
+Because MicYou does not collect personal information from any user, we do not knowingly collect personal data from children.
+
+## 7. Changes and Contact
+
+Updates to this Privacy Policy will be posted on this page with a revised "Last updated" date. If you have any questions about this policy, please contact us via:
+
+- iOS Issues: [github.com/MicYou-Dev/MicYou-iOS/issues](https://github.com/MicYou-Dev/MicYou-iOS/issues)
+- Desktop & General Issues: [github.com/MicYou-Dev/MicYou/issues](https://github.com/MicYou-Dev/MicYou/issues)
+- Community Discussions: [github.com/MicYou-Dev/MicYou/discussions](https://github.com/MicYou-Dev/MicYou/discussions)
 
 
 ---
@@ -2843,32 +2853,20 @@ Once streaming is active, select the virtual microphone driver in your target so
 
 ---
 
-# download
+# Download MicYou - Windows, macOS, Linux, Android, iOS
 
 URL: https://micyou.top/en/download
-
----
-layout: page
-title: Download MicYou - Windows, macOS, Linux, Android, iOS
-description: Download the latest MicYou releases for Windows, macOS, Linux, Android, and iOS to turn your phone into a high-quality PC microphone.
-keywords: MicYou download,MicYou install,Android microphone download,iOS microphone download,iPhone microphone,phone microphone download,Windows microphone,Linux microphone,macOS microphone
----
+Description: Download the latest MicYou releases for Windows, macOS, Linux, Android, and iOS to turn your phone into a high-quality PC microphone.
 
 <DownloadSection />
 
 
 ---
 
-# video
+# Video Tutorials - MicYou
 
 URL: https://micyou.top/en/video
-
----
-aside: false
-title: Video Tutorials - MicYou
-description: Watch video walkthroughs covering MicYou features, new updates, and step-by-step setup guides.
-keywords: MicYou tutorial,MicYou video,MicYou guide,phone microphone tutorial,Android microphone tutorial
----
+Description: Watch video walkthroughs covering MicYou features, new updates, and step-by-step setup guides.
 
 # Video Tutorials
 
@@ -2950,31 +2948,20 @@ Description: MicYou 支援透過 Wi-Fi、USB 與 Web 網頁連線，將手機麥
 
 ---
 
-# changelog
+# 更新日誌 - MicYou
 
 URL: https://micyou.top/zh-TW/changelog
-
----
-title: 更新日誌 - MicYou
-description: 查看 MicYou 各版本的功能更新、體驗改進與問題修復記錄。
-keywords: MicYou更新日誌,MicYou版本更新,MicYou新功能,MicYou更新記錄
-aside: false
----
+Description: 查看 MicYou 各版本的功能更新、體驗改進與問題修復記錄。
 
 <ChangelogViewer />
 
 
 ---
 
-# android-compat
+# Android 舊裝置相容構建 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/android-compat
-
----
-title: Android 舊裝置相容構建 - MicYou
-description: 為 Android 5.0+ (API 21+) 及老舊 32 位元裝置編譯相容版 MicYou 客戶端，讓閒置手機變身電腦麥克風。
-keywords: MicYou Android,Android相容構建,API 21,Android 5.0,老舊裝置,MultiDex,Gradle構建
----
+Description: 為 Android 5.0+ (API 21+) 及老舊 32 位元裝置編譯相容版 MicYou 客戶端，讓閒置手機變身電腦麥克風。
 
 # Android 舊裝置相容構建
 
@@ -3272,15 +3259,10 @@ MicYou 提供了原生 iOS 客戶端（[MicYou-iOS](https://github.com/MicYou-De
 
 ---
 
-# how-to-install-in-ios
+# 在 iOS 上安裝 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/how-to-install-in-ios
-
----
-title: 在 iOS 上安裝 - MicYou
-description: 在 iOS 裝置上自簽安裝 MicYou 的教學，支援使用 Sideloadly 或 LiveContainer + SideStore 進行側載安裝。
-keywords: MicYou iOS,iOS自簽,iOS側載,Sideloadly,SideStore,LiveContainer,IPA安裝,iPhone麥克風
----
+Description: 在 iOS 裝置上自簽安裝 MicYou 的教學，支援使用 Sideloadly 或 LiveContainer + SideStore 進行側載安裝。
 
 # 在 iOS 上安裝
 
@@ -3340,15 +3322,10 @@ keywords: MicYou iOS,iOS自簽,iOS側載,Sideloadly,SideStore,LiveContainer,IPA�
 
 ---
 
-# plugin-api-reference
+# 插件 API 參考 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-api-reference
-
----
-title: 插件 API 參考 - MicYou
-description: MicYou 插件系統完整 API 手冊：C ABI 結構體、WASM 匯入匯出、權限清單、訊息協定與錯誤碼。
-keywords: MicYou,插件API,Host API,WASM,Native,C ABI,權限
----
+Description: MicYou 插件系統完整 API 手冊：C ABI 結構體、WASM 匯入匯出、權限清單、訊息協定與錯誤碼。
 
 # 插件 API 參考
 
@@ -3509,15 +3486,10 @@ message PluginMessage {
 
 ---
 
-# plugin-best-practices
+# 插件最佳實踐與擴充架構 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-best-practices
-
----
-title: 插件最佳實踐與擴充架構 - MicYou
-description: MicYou 插件架構設計理念、行動端擴充路線、版本相容策略、安全模型與效能預算。
-keywords: MicYou,插件,最佳實踐,安全模型,版本相容,Android,架構設計
----
+Description: MicYou 插件架構設計理念、行動端擴充路線、版本相容策略、安全模型與效能預算。
 
 # 插件最佳實踐與擴充架構
 
@@ -3586,15 +3558,10 @@ keywords: MicYou,插件,最佳實踐,安全模型,版本相容,Android,架構設
 
 ---
 
-# plugin-development-guide
+# 插件開發指南 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-development-guide
-
----
-title: 插件開發指南 - MicYou
-description: 完整的 MicYou 插件開發教學：快速起步、Manifest 規範、Native 與 WASM 插件撰寫、Host API 及跨端通訊。
-keywords: MicYou,插件開發,WASM,Native,manifest,範例插件,Host API
----
+Description: 完整的 MicYou 插件開發教學：快速起步、Manifest 規範、Native 與 WASM 插件撰寫、Host API 及跨端通訊。
 
 # 插件開發指南
 
@@ -3832,15 +3799,10 @@ await callHost('play', { id: 'beep' });
 
 ---
 
-# plugin-marketplace-policy
+# 插件市集規範與准入政策 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-marketplace-policy
-
----
-title: 插件市集規範與准入政策 - MicYou
-description: 發布至 MicYou 官方插件市集的准入標準、GPLv3 插件例外條款、安全性要求與提交審核流程。
-keywords: MicYou,插件市集,准入政策,GPL例外,安全規範,提交流程
----
+Description: 發布至 MicYou 官方插件市集的准入標準、GPLv3 插件例外條款、安全性要求與提交審核流程。
 
 # 插件市集規範與准入政策
 
@@ -3888,15 +3850,10 @@ MicYou 專案主程式碼採用 GNU GPLv3 授權條款，並附加官方插件�
 
 ---
 
-# plugin-overview
+# 插件系統總覽 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-overview
-
----
-title: 插件系統總覽 - MicYou
-description: MicYou 插件系統架構設計：Native 與 WASM 雙執行階段、DSP 音訊處理鏈路接入、跨端訊息匯流排與插件分類。
-keywords: MicYou,插件系統,WASM,Native,架構,DSP,跨端同步
----
+Description: MicYou 插件系統架構設計：Native 與 WASM 雙執行階段、DSP 音訊處理鏈路接入、跨端訊息匯流排與插件分類。
 
 # 插件系統總覽
 
@@ -3997,15 +3954,10 @@ sequenceDiagram
 
 ---
 
-# plugin-package-format
+# 插件套件格式規範 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-package-format
-
----
-title: 插件套件格式規範 - MicYou
-description: MicYou 插件目錄結構、plugin.json 清單定義、ZIP 打包分發與市集索引規範。
-keywords: MicYou,插件套件,ZIP打包,插件市集,自動更新,套件格式
----
+Description: MicYou 插件目錄結構、plugin.json 清單定義、ZIP 打包分發與市集索引規範。
 
 # 插件套件格式規範
 
@@ -4090,15 +4042,10 @@ MicYou 官方插件市集透過公開 Git 儲存庫維護索引與分發：
 
 ---
 
-# plugin-user-guide
+# 插件使用指南 - MicYou
 
 URL: https://micyou.top/zh-TW/docs/plugin/plugin-user-guide
-
----
-title: 插件使用指南 - MicYou
-description: MicYou 插件安裝、管理、設定修改、音效板與手機跨端同步使用說明。
-keywords: MicYou,插件,使用者指南,安裝插件,音效板,插件市集,跨端同步
----
+Description: MicYou 插件安裝、管理、設定修改、音效板與手機跨端同步使用說明。
 
 # 插件使用指南
 
@@ -4174,6 +4121,68 @@ keywords: MicYou,插件,使用者指南,安裝插件,音效板,插件市集,跨�
 
 ### 啟用 DSP 插件後聲音卡頓或爆音？
 - 即時音訊處理對效能有嚴格要求。如果在主音訊處理函式中執行了耗時 I/O 或大記憶體配置，會導致音訊掉幀。請先停用該插件，並在插件日誌中排查效能瓶頸。
+
+
+---
+
+# 隱私權政策 - MicYou
+
+URL: https://micyou.top/zh-TW/docs/privacy
+Description: MicYou（含 iOS、Android 與桌面版）的隱私權政策說明。MicYou 不收集、儲存或追蹤任何個人資料，麥克風音訊僅透過區域網路或 USB 直接傳送至你自己的電腦。
+
+# 隱私權政策
+
+最後更新日期：2026 年 12 月 31 日
+
+本隱私權政策適用於開源專案 MicYou 提供的行動端與桌面端軟體（包括 **MicYou for iOS**、**MicYou for Android** 及 **MicYou 桌面版**）。MicYou 的核心設計原則是本機直連與隱私優先：**我們不收集、不儲存、不出售也不分享你的任何個人資料**。
+
+## 1. 我們收集哪些資料
+
+**不收集任何資料。**
+
+- MicYou 無需註冊或登入帳號即可使用。
+- MicYou 不收集任何個人識別資訊、使用行為統計、遙測資料、當機回報或廣告識別碼。
+- 應用程式內未整合任何第三方廣告 SDK、統計分析 SDK 或跨應用程式追蹤程式碼（在 iOS 隱私權清單 `PrivacyInfo.xcprivacy` 中明確宣告 `NSPrivacyTracking = false` 及空的資料收集項目）。
+
+## 2. 權限與本機資料處理說明
+
+為實現將行動裝置作為電腦麥克風的核心功能，MicYou 僅請求必要的系統權限，所有資料皆於本機處理：
+
+- **麥克風權限**：僅在你主動發起連線並傳輸期間擷取音訊，音訊串流透過區域網路（Wi-Fi）或 USB 傳輸線點對點直接傳送至你自行選擇的電腦端 MicYou 接收程式。音訊不會上傳至開發者或任何第三方伺服器，應用程式亦不會錄製或保存音訊檔案。
+- **區域網路與 Bonjour 權限（iOS）**：僅用於透過 Bonjour 服務（`_micyou._tcp`）自動尋找並連線同一區域網路內的 MicYou 桌面版。
+- **背景音訊與即時動態（iOS）**：僅用於在你鎖定螢幕或切換應用程式時維持麥克風音訊持續傳輸，並在鎖定畫面即時動態與靈動島上顯示連線狀態及靜音／中斷控制。
+- **本機偏好設定儲存**：你的音訊格式、增益設定與常用電腦位址僅儲存於裝置本機（例如 iOS 的 `UserDefaults`），不會離開你的裝置。
+
+## 3. 使用者主動觸發的操作與外部連結
+
+- **診斷資訊與日誌匯出**：當你在「關於」頁面主動點擊「複製診斷資訊」、「匯出日誌」或「回報問題」時，應用程式僅產生由你檢視並決定是否分享的技術摘要（應用程式版本、系統版本、裝置型號與音訊／傳輸設定）。診斷摘要會自動排除 IP 位址及個人裝置名稱。
+- **更新檢查與外部連結**：
+  - 點擊說明文件、原始碼儲存庫或社群入口會在瀏覽器中開啟對應外部網站。
+  - 透過 App Store 或 TestFlight 安裝的 MicYou for iOS 由 Apple 推送更新，應用程式內不會進行 GitHub 更新檢查，也不會在啟動時向外部伺服器發送請求。
+  - 透過 GitHub Releases 自行側載或安裝的桌面版／行動版，在開啟自動檢查更新時會向 GitHub 查詢最新公開版本資訊，該請求不附帶任何個人識別資訊。
+
+## 4. 文件網站說明（micyou.top）
+
+本隱私權政策所在頁面屬於 MicYou 的靜態文件網站（`micyou.top`），獨立於 MicYou 行動端與桌面端軟體運行。網站使用注重隱私、無 Cookie 的 Umami 統計匿名頁面瀏覽量，並讀取 GitHub 公開的發行版本與貢獻者資訊。MicYou 應用程式本身不包含任何網站統計程式碼。
+
+## 5. 開源透明性
+
+MicYou 全部原始碼皆公開託管於 GitHub，任何人皆可檢視其網路行為與權限使用方式：
+
+- 桌面版與 Android 版：[github.com/MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou)
+- iOS 版：[github.com/MicYou-Dev/MicYou-iOS](https://github.com/MicYou-Dev/MicYou-iOS)
+
+## 6. 兒童隱私
+
+由於 MicYou 不向任何使用者收集個人資料，我們不會在知情或不知情的情況下收集兒童的個人資訊。
+
+## 7. 隱私權政策的更新與聯絡方式
+
+如本隱私權政策有所修訂，更新後的內容將直接發佈於本頁面並更新頂部日期。若你對隱私保護有任何疑問，可透過以下管道聯繫開發者：
+
+- iOS 版問題回饋：[github.com/MicYou-Dev/MicYou-iOS/issues](https://github.com/MicYou-Dev/MicYou-iOS/issues)
+- 桌面版與一般問題回饋：[github.com/MicYou-Dev/MicYou/issues](https://github.com/MicYou-Dev/MicYou/issues)
+- 社群討論：[github.com/MicYou-Dev/MicYou/discussions](https://github.com/MicYou-Dev/MicYou/discussions)
 
 
 ---
@@ -4305,32 +4314,20 @@ iOS 透過 USB 連線時音訊固定使用 TCP 傳輸。
 
 ---
 
-# download
+# 下載 MicYou - Windows、macOS、Linux、Android、iOS
 
 URL: https://micyou.top/zh-TW/download
-
----
-layout: page
-title: 下載 MicYou - Windows、macOS、Linux、Android、iOS
-description: 獲取 MicYou 最新版本客戶端，支援 Windows、macOS、Linux、Android 與 iOS，快速將手機麥克風串流至電腦。
-keywords: MicYou下載,MicYou安裝,Android麥克風下載,iOS麥克風下載,iPhone麥克風,手機麥克風下載,Windows麥克風,Linux麥克風,macOS麥克風
----
+Description: 獲取 MicYou 最新版本客戶端，支援 Windows、macOS、Linux、Android 與 iOS，快速將手機麥克風串流至電腦。
 
 <DownloadSection />
 
 
 ---
 
-# video
+# 影片教學 - MicYou
 
 URL: https://micyou.top/zh-TW/video
-
----
-aside: false
-title: 影片教學 - MicYou
-description: 透過影片快速了解 MicYou 的功能特色、版本更新與實際設定使用流程。
-keywords: MicYou教學,MicYou影片,MicYou使用教學,手機麥克風教學,Android麥克風教學
----
+Description: 透過影片快速了解 MicYou 的功能特色、版本更新與實際設定使用流程。
 
 # 影片教學
 
